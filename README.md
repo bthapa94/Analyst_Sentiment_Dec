@@ -12,7 +12,7 @@ This project classifies whether a firm is subject to a securities class-action (
 
 One notebook produces all tables, figures and appendices of the paper and saves them to one Excel workbook.
 
-Run in Google Colab: https://colab.research.google.com/github/bthapa94/Analyst_Sentiment_Class_Actions/blob/main/earnings_call_analysis.ipynb
+Run in Google Colab: https://colab.research.google.com/github/bthapa94/Analyst_Sentiment_Dec/blob/main/earnings_call_analysis.ipynb
 
 ---
 
@@ -177,4 +177,3 @@ Key parameters in **Section 1** of the notebook:
 | 7 | Table 7 and Table 8 | Fine tuning and paired t-test |
 | 8 | Table 9, Appendix VI and VII | Class-imbalance scenarios |
 | 9 | Save results | Write `Results.xlsx` |
-
